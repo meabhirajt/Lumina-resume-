@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10103d">
+  <title>Admin Access — Lumina Resume</title>
+  <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../css/admin.css"><link rel="stylesheet" href="../css/admin-responsive.css">
+  <script defer src="../js/storage.js"></script><script defer src="../js/admin-auth.js"></script><script defer src="../js/admin-guard.js"></script><script defer src="../js/admin-login.js"></script>
+</head>
+<body data-admin-page="login" class="admin-login-page">
+  <main class="admin-login-wrap">
+    <a class="brand admin-login-brand" href="../index.html">Lumina <span>Resume</span><small>ADMIN</small></a>
+    <section class="admin-login-card">
+      <div class="admin-login-mark">✦</div>
+      <p class="admin-eyebrow">PRIVATE WORKSPACE · FRONTEND DEMO</p>
+      <h1 id="adminLoginTitle">Admin sign in</h1>
+      <p class="admin-login-subtitle" id="adminLoginSubtitle">Sign in to manage this browser’s Lumina demo data.</p>
+      <div class="admin-demo-notice"><strong>Demo limitation</strong><br>Admin credentials and data live in browser storage. This is not production authentication and can be altered or cleared by anyone with browser access.</div>
+      <form class="admin-form" id="adminLoginForm" novalidate>
+        <label class="admin-field" id="adminNameField" hidden>Display name<input name="name" autocomplete="name" placeholder="Lumina Admin" minlength="2"></label>
+        <label class="admin-field">Admin email<input name="email" type="email" autocomplete="username" required placeholder="admin@example.com"></label>
+        <label class="admin-field">Password<input name="password" type="password" autocomplete="current-password" required minlength="12" placeholder="At least 12 characters"></label>
+        <label class="admin-field" id="adminConfirmField" hidden>Confirm password<input name="confirmPassword" type="password" autocomplete="new-password" minlength="12" placeholder="Enter password again"></label>
+        <label class="admin-check"><input id="showAdminPassword" type="checkbox"> Show password</label>
+        <button class="admin-primary-button" id="adminSubmit" type="submit">Sign in</button>
+        <div id="adminAuthMessage" aria-live="polite"></div>
+      </form>
+      <p class="admin-login-footer"><a href="../index.html">← Back to Lumina Resume</a></p>
+    </section>
+    <p class="admin-login-caption">First visit? This page guides you through one-time local demo admin setup.</p>
+  </main>
+</body>
+</html>

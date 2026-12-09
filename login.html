@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f4ff"><title>Sign In — Lumina Resume</title><link rel="stylesheet" href="styles.css"><script defer src="js/storage.js"></script><script defer src="js/auth.js"></script><script defer src="js/auth-guard.js"></script><script defer src="js/navigation.js"></script><script defer src="js/app.js"></script><script defer src="js/login.js"></script></head>
+<body data-page="login"><div data-site-header></div><main class="module-main page-width"><section class="auth-card content-card">
+  <div class="module-heading"><span class="eyebrow">WELCOME BACK</span><h1>Welcome Back!</h1><p>Sign in to continue building your professional career.</p></div>
+  <div class="notice notice-demo auth-warning">Demo authentication only: passwords are PBKDF2-hashed in this browser, but frontend-only accounts are not production-secure. Do not reuse a real password.</div>
+  <form class="stack" id="loginForm" novalidate>
+    <label class="field">Email Address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <label class="field">Password<input name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="Enter your password"></label>
+    <div class="auth-options"><label class="check-option"><input id="showPassword" type="checkbox"> Show password</label><label class="check-option"><input name="remember" type="checkbox"> Remember Me</label></div>
+    <div class="auth-forgot"><a href="forgot-password.html">Forgot Password?</a></div>
+    <button class="button button-gradient auth-submit" type="submit">Sign In</button><div id="authMessage" aria-live="polite"></div>
+  </form>
+  <p class="auth-switch">Don't have an account? <a href="register.html">Create Account</a></p>
+</section></main><div data-site-footer></div></body></html>

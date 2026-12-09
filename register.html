@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f4ff"><title>Create Account — Lumina Resume</title><link rel="stylesheet" href="styles.css"><script defer src="js/storage.js"></script><script defer src="js/auth.js"></script><script defer src="js/auth-guard.js"></script><script defer src="js/navigation.js"></script><script defer src="js/app.js"></script><script defer src="js/register.js"></script></head>
+<body data-page="register"><div data-site-header></div><main class="module-main page-width"><section class="auth-card content-card">
+  <div class="module-heading"><span class="eyebrow">START YOUR NEXT CHAPTER</span><h1>Create Your Account</h1><p>Join Lumina Resume and build your career with confidence.</p></div>
+  <div class="notice notice-demo auth-warning">Demo authentication only: passwords are PBKDF2-hashed in this browser, but frontend-only accounts are not production-secure. Do not reuse a real password.</div>
+  <form class="stack" id="registerForm" novalidate>
+    <label class="field">Full Name<input name="name" autocomplete="name" required minlength="2" placeholder="Alex Morgan"></label>
+    <label class="field">Email Address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <label class="field">Password<input name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters"></label>
+    <label class="field">Confirm Password<input name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Enter your password again"></label>
+    <label class="check-option"><input id="showPassword" type="checkbox"> Show passwords</label>
+    <button class="button button-gradient auth-submit" type="submit">Create Account</button><div id="authMessage" aria-live="polite"></div>
+  </form>
+  <p class="auth-switch">Already have an account? <a href="login.html">Sign In</a></p>
+</section></main><div data-site-footer></div></body></html>
